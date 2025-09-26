@@ -34,7 +34,7 @@ const AuthenticationHeader = () => {
             </Link>
             <div className="flex items-center space-x-2 text-muted-foreground">
               <Icon name="Shield" size={16} className="text-success" />
-              <span className="text-sm">Secure Platform</span>
+              <span className="text-sm"></span>
             </div>
           </nav>
 
